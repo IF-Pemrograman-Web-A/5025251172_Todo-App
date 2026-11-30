@@ -9,7 +9,8 @@ RUN apt-get update \
 
 # Enable Apache configuration
 RUN a2enmod rewrite headers \
-    && sed -i 's/AllowOverride None/AllowOverride All/g' /etc/apache2/apache2.conf
+    && sed -i 's/AllowOverride None/AllowOverride All/g' /etc/apache2/apache2.conf \
+    && sed -i '/^[[:space:]]*Alias \/icons\/ /d' /etc/apache2/mods-available/alias.conf
 
 # Copy application files
 COPY . /var/www/html/
