@@ -14,6 +14,10 @@ RUN a2enmod rewrite headers \
 # Copy application files
 COPY . /var/www/html/
 
+# Verify PWA icons
+RUN test -s /var/www/html/icons/icon-192.png \
+    && test -s /var/www/html/icons/icon-512.png
+
 # Prepare upload folder
 RUN mkdir -p /var/www/html/uploads \
     && chown -R www-data:www-data /var/www/html/uploads
