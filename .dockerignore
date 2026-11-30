@@ -1,0 +1,17 @@
+# Git files
+.git
+.gitignore
+
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Database backups
+*.backup
+*.dump
+*.sql
+
+# Local development files
+.vscode
+node_modules

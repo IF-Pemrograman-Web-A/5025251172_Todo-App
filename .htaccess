@@ -1,0 +1,12 @@
+# Disable directory listing
+Options -Indexes
+
+# Protect configuration files
+<FilesMatch "^(config\.php|\.env(\..*)?|\.gitignore|\.dockerignore|Dockerfile)$">
+    Require all denied
+</FilesMatch>
+
+# Prevent exposing backup files
+<FilesMatch "\.(backup|dump|sql)$">
+    Require all denied
+</FilesMatch>
