@@ -195,7 +195,7 @@ if (!in_array($currentScope, ["personal", "shared"], true)) {
             </form>
         </section>
 
-        <footer>[E06] The Endpoint of Portals</footer>
+        <footer>[E07] The Surface Realm</footer>
 
     </div>
 
