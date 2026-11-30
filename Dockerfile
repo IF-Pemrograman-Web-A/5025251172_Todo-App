@@ -18,6 +18,10 @@ COPY . /var/www/html/
 RUN test -s /var/www/html/icons/icon-192.png \
     && test -s /var/www/html/icons/icon-512.png
 
+# Check icon directory and permissions
+RUN ls -ld /var/www/html /var/www/html/icons \
+    && ls -l /var/www/html/icons/
+
 # Prepare upload folder
 RUN mkdir -p /var/www/html/uploads \
     && chown -R www-data:www-data /var/www/html/uploads
