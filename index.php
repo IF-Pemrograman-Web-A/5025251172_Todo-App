@@ -1,4 +1,6 @@
 <?php
+require_once "config.php";
+
 $currentScope = $_GET["scope"] ?? "personal";
 
 if (!in_array($currentScope, ["personal", "shared"], true)) {
